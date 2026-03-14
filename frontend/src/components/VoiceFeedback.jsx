@@ -88,6 +88,7 @@ const VoiceFeedback = ({
 
                 const audio = new Audio(audioUrl);
                 audio.preload = 'auto';
+                audio.playsInline = true;
 
                 // Get actual audio duration for accurate word sync
                 audio.onloadedmetadata = () => {

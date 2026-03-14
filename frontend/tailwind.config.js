@@ -8,17 +8,22 @@ export default {
         extend: {
             colors: {
                 neutral: {
-                    950: '#0a0a0a', // OLED Black
+                    850: '#151515', // Card bg
+                    900: '#0f0f0f', // Main bg
+                    950: '#050505', // Darker bg
                 },
                 brand: {
-                    primary: '#6366f1', // Indigo 500
-                    secondary: '#ec4899', // Pink 500
+                    primary: '#7c3aed', // Primary Purple (Lovable-like)
+                    secondary: '#a78bfa', // Lighter Purple
+                    accent: '#38bdf8', // Blue accent
                 }
+            },
+            fontFamily: {
+                sans: ['Inter', 'sans-serif'],
             },
             animation: {
                 'fade-in': 'fadeIn 0.5s ease-out',
                 'slide-up': 'slideUp 0.5s ease-out',
-                'typing': 'typing 3.5s steps(40, end)',
             },
             keyframes: {
                 fadeIn: {
@@ -26,7 +31,7 @@ export default {
                     '100%': { opacity: '1' },
                 },
                 slideUp: {
-                    '0%': { transform: 'translateY(20px)', opacity: '0' },
+                    '0%': { transform: 'translateY(10px)', opacity: '0' },
                     '100%': { transform: 'translateY(0)', opacity: '1' },
                 }
             }
